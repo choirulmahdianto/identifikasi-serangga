@@ -1,0 +1,629 @@
+{
+ "bukan-serangga": {
+  "nama": "Bukan serangga",
+  "nama_lengkap": "Bukan serangga (Arthropoda lain)",
+  "tingkat": "catatan",
+  "induk": "arthropoda",
+  "nama_umum": "",
+  "label": [
+   "Di luar kelas Insecta"
+  ],
+  "ciri": [],
+  "contoh": "Laba-laba, tungau merah, lipan, kaki seribu, isopoda.",
+  "keterangan": "Hewan ini kemungkinan anggota Arthropoda lain: <b>Arachnida</b> (laba-laba, kalajengking, tungau, caplak: 4 pasang kaki, tanpa antena), <b>Myriapoda</b> (kaki seribu dan lipan: banyak pasang kaki), atau <b>Crustacea</b> (udang, kepiting, kutu kayu/isopoda: 2 pasang antena).",
+  "kunci_lanjut": null,
+  "sumber": [
+   "gullan2014"
+  ]
+ },
+ "diptera": {
+  "nama": "Diptera",
+  "nama_lengkap": "Diptera",
+  "tingkat": "ordo",
+  "induk": "insecta",
+  "nama_umum": "Lalat, nyamuk, agas",
+  "label": [
+   "Holometabola",
+   "Sayap 1 pasang"
+  ],
+  "ciri": [
+   "Hanya sepasang sayap depan bermembran",
+   "Sayap belakang menjadi halter",
+   "Mulut mengisap, menjilat atau menusuk"
+  ],
+  "contoh": "Lalat buah (<i>Bactrocera</i> spp.), nyamuk <i>Aedes aegypti</i> dan <i>Anopheles</i>, lalat rumah, lalat parasitoid Tachinidae.",
+  "keterangan": "Mencakup hama penting (lalat buah), vektor penyakit (DBD, malaria), penyerbuk, dan musuh alami.",
+  "kunci_lanjut": null,
+  "sumber": [
+   "borror1996",
+   "gullan2014"
+  ]
+ },
+ "dermaptera": {
+  "nama": "Dermaptera",
+  "nama_lengkap": "Dermaptera",
+  "tingkat": "ordo",
+  "induk": "insecta",
+  "nama_umum": "Cocopet / cecopet",
+  "label": [
+   "Hemimetabola"
+  ],
+  "ciri": [
+   "Ujung abdomen dengan capit (forsep)",
+   "Sayap depan pendek seperti kulit; sayap belakang terlipat di bawahnya",
+   "Mulut menggigit-mengunyah"
+  ],
+  "contoh": "<i>Euborellia annulipes</i>, <i>Chelisoches morio</i>.",
+  "keterangan": "Beberapa jenis adalah predator penting pada tanaman jagung dan kelapa.",
+  "kunci_lanjut": null,
+  "sumber": [
+   "borror1996",
+   "gullan2014"
+  ]
+ },
+ "coleoptera": {
+  "nama": "Coleoptera",
+  "nama_lengkap": "Coleoptera",
+  "tingkat": "ordo",
+  "induk": "insecta",
+  "nama_umum": "Kumbang",
+  "label": [
+   "Holometabola",
+   "Ordo terbesar"
+  ],
+  "ciri": [
+   "Sayap depan berupa elitra yang keras tanpa vena",
+   "Elitra bertemu lurus di garis tengah punggung",
+   "Mulut menggigit-mengunyah"
+  ],
+  "contoh": "Kumbang kelapa <i>Oryctes rhinoceros</i>, penggerek buah kopi <i>Hypothenemus hampei</i>, kumbang koksi predator (Coccinellidae).",
+  "keterangan": "Ordo dengan jumlah spesies terbanyak; terdiri atas hama, predator, pengurai, dan penyerbuk.",
+  "kunci_lanjut": null,
+  "sumber": [
+   "borror1996",
+   "gullan2014"
+  ]
+ },
+ "hemiptera": {
+  "nama": "Hemiptera",
+  "nama_lengkap": "Hemiptera",
+  "tingkat": "ordo",
+  "induk": "insecta",
+  "nama_umum": "Kepik, wereng, tonggeret, kutu daun, kutu kebul, kutu putih",
+  "label": [
+   "Hemimetabola",
+   "Mulut menusuk-mengisap"
+  ],
+  "ciri": [
+   "Alat mulut berupa paruh (rostrum) beruas",
+   "Sayap depan hemelitra (kepik) atau bermembran seragam (wereng, kutu daun)",
+   "Banyak bentuk tidak bersayap (kutu daun, kutu sisik)"
+  ],
+  "contoh": "Wereng batang coklat <i>Nilaparvata lugens</i>, kutu kebul <i>Bemisia tabaci</i>, walang sangit <i>Leptocorisa oratorius</i>, kepik busuk kopi <i>Antestiopsis</i>.",
+  "keterangan": "Mencakup banyak hama utama tanaman dan vektor virus tumbuhan. Klasifikasi lama memisahkan Homoptera dan Heteroptera; kini keduanya digabung dalam Hemiptera.",
+  "kunci_lanjut": null,
+  "sumber": [
+   "borror1996",
+   "gullan2014"
+  ]
+ },
+ "orthoptera": {
+  "nama": "Orthoptera",
+  "nama_lengkap": "Orthoptera",
+  "tingkat": "ordo",
+  "induk": "insecta",
+  "nama_umum": "Belalang, jangkrik, gangsir, anjing tanah",
+  "label": [
+   "Hemimetabola"
+  ],
+  "ciri": [
+   "Femur kaki belakang membesar untuk melompat (atau kaki depan penggali pada anjing tanah)",
+   "Sayap depan berupa tegmina",
+   "Mulut menggigit-mengunyah; banyak jenis bersuara (stridulasi)"
+  ],
+  "contoh": "Belalang kembara <i>Locusta migratoria</i>, jangkrik <i>Gryllus bimaculatus</i>, anjing tanah <i>Gryllotalpa</i>.",
+  "keterangan": "Sebagian hama pemakan daun; jangkrik juga dibudidayakan sebagai pakan dan pangan.",
+  "kunci_lanjut": null,
+  "sumber": [
+   "borror1996",
+   "gullan2014"
+  ]
+ },
+ "mantodea": {
+  "nama": "Mantodea",
+  "nama_lengkap": "Mantodea",
+  "tingkat": "ordo",
+  "induk": "insecta",
+  "nama_umum": "Belalang sembah",
+  "label": [
+   "Hemimetabola",
+   "Predator"
+  ],
+  "ciri": [
+   "Kaki depan raptorial berduri",
+   "Protoraks memanjang",
+   "Kepala segitiga yang dapat berputar"
+  ],
+  "contoh": "<i>Hierodula</i> spp., belalang sembah anggrek <i>Hymenopus coronatus</i>.",
+  "keterangan": "Predator umum serangga lain.",
+  "kunci_lanjut": null,
+  "sumber": [
+   "borror1996",
+   "gullan2014"
+  ]
+ },
+ "phasmida": {
+  "nama": "Phasmida",
+  "nama_lengkap": "Phasmida (Phasmatodea)",
+  "tingkat": "ordo",
+  "induk": "insecta",
+  "nama_umum": "Belalang ranting, belalang daun",
+  "label": [
+   "Hemimetabola",
+   "Herbivora"
+  ],
+  "ciri": [
+   "Tubuh memanjang seperti ranting atau pipih seperti daun",
+   "Kaki depan tidak raptorial",
+   "Gerak lambat; kamuflase kuat"
+  ],
+  "contoh": "<i>Phyllium</i> spp. (belalang daun), <i>Phobaeticus</i> spp.",
+  "keterangan": "Pemakan daun; jarang menjadi hama penting.",
+  "kunci_lanjut": null,
+  "sumber": [
+   "borror1996",
+   "gullan2014"
+  ]
+ },
+ "blattodea": {
+  "nama": "Blattodea",
+  "nama_lengkap": "Blattodea",
+  "tingkat": "ordo",
+  "induk": "insecta",
+  "nama_umum": "Kecoa",
+  "label": [
+   "Hemimetabola"
+  ],
+  "ciri": [
+   "Tubuh pipih oval",
+   "Pronotum lebar menutupi kepala",
+   "Antena panjang seperti benang; kaki berduri untuk berlari"
+  ],
+  "contoh": "<i>Periplaneta americana</i>, <i>Blattella germanica</i>.",
+  "keterangan": "Sebagian besar pengurai; beberapa jenis menjadi hama permukiman dan pembawa patogen.",
+  "kunci_lanjut": null,
+  "sumber": [
+   "borror1996",
+   "gullan2014"
+  ]
+ },
+ "isoptera": {
+  "nama": "Isoptera",
+  "nama_lengkap": "Isoptera (rayap), infraordo dalam Blattodea",
+  "tingkat": "infraordo",
+  "induk": "blattodea",
+  "nama_umum": "Rayap / laron",
+  "label": [
+   "Hemimetabola",
+   "Serangga sosial"
+  ],
+  "ciri": [
+   "Antena seperti untaian manik-manik",
+   "Laron: 2 pasang sayap yang sama ukuran dan mudah lepas",
+   "Pekerja dan prajurit pucat, lunak, tanpa sayap, hidup berkoloni"
+  ],
+  "contoh": "<i>Coptotermes curvignathus</i>, <i>Macrotermes gilvus</i>.",
+  "keterangan": "Dulu ordo Isoptera; bukti filogeni molekuler menunjukkan rayap adalah kecoa sosial sehingga kini dimasukkan ke dalam Blattodea (Inward dkk. 2007). Pengurai penting sekaligus hama kayu dan tanaman perkebunan.",
+  "kunci_lanjut": null,
+  "sumber": [
+   "borror1996",
+   "gullan2014",
+   "inward2007"
+  ]
+ },
+ "lepidoptera": {
+  "nama": "Lepidoptera",
+  "nama_lengkap": "Lepidoptera",
+  "tingkat": "ordo",
+  "induk": "insecta",
+  "nama_umum": "Kupu-kupu dan ngengat",
+  "label": [
+   "Holometabola"
+  ],
+  "ciri": [
+   "Sayap dan tubuh tertutup sisik",
+   "Alat mulut belalai (proboscis) menggulung",
+   "Larva berupa ulat"
+  ],
+  "contoh": "Ulat grayak <i>Spodoptera frugiperda</i>, penggerek batang padi <i>Scirpophaga incertulas</i>, kupu sayap burung <i>Ornithoptera</i> (dilindungi).",
+  "keterangan": "Larvanya banyak menjadi hama; imagonya penyerbuk. Beberapa kupu dilindungi undang-undang.",
+  "kunci_lanjut": null,
+  "sumber": [
+   "borror1996",
+   "gullan2014"
+  ]
+ },
+ "thysanoptera": {
+  "nama": "Thysanoptera",
+  "nama_lengkap": "Thysanoptera",
+  "tingkat": "ordo",
+  "induk": "insecta",
+  "nama_umum": "Thrips",
+  "label": [
+   "Ukuran < 3 mm"
+  ],
+  "ciri": [
+   "Sayap sempit dengan rumbai rambut panjang (atau tidak bersayap)",
+   "Mulut kerucut asimetris untuk meraut-mengisap",
+   "Tubuh ramping memanjang"
+  ],
+  "contoh": "<i>Thrips parvispinus</i> pada cabai, <i>Scirtothrips dorsalis</i>.",
+  "keterangan": "Hama hortikultura dan vektor tospovirus.",
+  "kunci_lanjut": null,
+  "sumber": [
+   "borror1996",
+   "gullan2014"
+  ]
+ },
+ "odonata": {
+  "nama": "Odonata",
+  "nama_lengkap": "Odonata",
+  "tingkat": "ordo",
+  "induk": "insecta",
+  "nama_umum": "Capung dan capung jarum",
+  "label": [
+   "Hemimetabola",
+   "Predator"
+  ],
+  "ciri": [
+   "Antena sangat pendek; mata majemuk besar",
+   "Sayap dengan banyak vena, nodus, dan pterostigma",
+   "Abdomen panjang ramping; nimfa akuatik"
+  ],
+  "contoh": "<i>Orthetrum sabina</i>, <i>Pantala flavescens</i>, capung jarum <i>Agriocnemis</i>.",
+  "keterangan": "Predator serangga di sawah; nimfanya bioindikator kualitas air.",
+  "kunci_lanjut": null,
+  "sumber": [
+   "borror1996",
+   "gullan2014"
+  ]
+ },
+ "ephemeroptera": {
+  "nama": "Ephemeroptera",
+  "nama_lengkap": "Ephemeroptera",
+  "tingkat": "ordo",
+  "induk": "insecta",
+  "nama_umum": "Lalat sehari (mayfly)",
+  "label": [
+   "Hemimetabola",
+   "Akuatik"
+  ],
+  "ciri": [
+   "2&#8211;3 filamen ekor panjang",
+   "Sayap ditegakkan di atas punggung; sayap belakang kecil",
+   "Antena pendek; imago tidak makan"
+  ],
+  "contoh": "Famili Baetidae, Heptageniidae.",
+  "keterangan": "Nimfanya bioindikator air bersih.",
+  "kunci_lanjut": null,
+  "sumber": [
+   "borror1996",
+   "gullan2014"
+  ]
+ },
+ "trichoptera": {
+  "nama": "Trichoptera",
+  "nama_lengkap": "Trichoptera",
+  "tingkat": "ordo",
+  "induk": "insecta",
+  "nama_umum": "Lalat kadis (caddisfly)",
+  "label": [
+   "Holometabola",
+   "Larva akuatik"
+  ],
+  "ciri": [
+   "Sayap berambut (bukan bersisik)",
+   "Sayap dilipat seperti atap; antena panjang",
+   "Larva membuat selubung dari pasir/serasah di air"
+  ],
+  "contoh": "Famili Hydropsychidae, Leptoceridae.",
+  "keterangan": "Bioindikator kualitas air sungai.",
+  "kunci_lanjut": null,
+  "sumber": [
+   "borror1996",
+   "gullan2014"
+  ]
+ },
+ "hymenoptera": {
+  "nama": "Hymenoptera",
+  "nama_lengkap": "Hymenoptera",
+  "tingkat": "ordo",
+  "induk": "insecta",
+  "nama_umum": "Semut, lebah, tawon, tabuhan, parasitoid",
+  "label": [
+   "Holometabola"
+  ],
+  "ciri": [
+   "Sayap belakang lebih kecil dan terkait ke sayap depan (bila bersayap)",
+   "Sering berpinggang ramping (petiolus)",
+   "Betina dengan ovipositor atau sengat"
+  ],
+  "contoh": "Semut rangrang <i>Oecophylla smaragdina</i>, lebah madu <i>Apis cerana</i>, parasitoid <i>Trichogramma</i>.",
+  "keterangan": "Penyerbuk, predator, dan parasitoid utama dalam pengendalian hayati.",
+  "kunci_lanjut": null,
+  "sumber": [
+   "borror1996",
+   "gullan2014"
+  ]
+ },
+ "plecoptera": {
+  "nama": "Plecoptera",
+  "nama_lengkap": "Plecoptera",
+  "tingkat": "ordo",
+  "induk": "insecta",
+  "nama_umum": "Lalat batu (stonefly)",
+  "label": [
+   "Hemimetabola",
+   "Akuatik"
+  ],
+  "ciri": [
+   "Sepasang cersi di ujung abdomen",
+   "Sayap dilipat rata di atas punggung",
+   "Nimfa di sungai berarus deras"
+  ],
+  "contoh": "<i>Neoperla</i> spp.",
+  "keterangan": "Bioindikator sungai yang bersih dan kaya oksigen.",
+  "kunci_lanjut": null,
+  "sumber": [
+   "borror1996",
+   "gullan2014"
+  ]
+ },
+ "mecoptera": {
+  "nama": "Mecoptera",
+  "nama_lengkap": "Mecoptera",
+  "tingkat": "ordo",
+  "induk": "insecta",
+  "nama_umum": "Lalat kalajengking",
+  "label": [
+   "Holometabola"
+  ],
+  "ciri": [
+   "Kepala memanjang membentuk moncong",
+   "Dua pasang sayap ramping sama besar",
+   "Jantan beberapa jenis dengan ujung abdomen seperti ekor kalajengking"
+  ],
+  "contoh": "<i>Neopanorpa</i> spp.",
+  "keterangan": "Jarang dijumpai; umumnya pemakan bangkai serangga.",
+  "kunci_lanjut": null,
+  "sumber": [
+   "borror1996",
+   "gullan2014"
+  ]
+ },
+ "megaloptera": {
+  "nama": "Megaloptera",
+  "nama_lengkap": "Megaloptera",
+  "tingkat": "ordo",
+  "induk": "insecta",
+  "nama_umum": "Dobsonfly, alderfly",
+  "label": [
+   "Holometabola",
+   "Larva akuatik"
+  ],
+  "ciri": [
+   "Tubuh besar; sayap dengan banyak vena",
+   "Sayap belakang dengan area anal lebar",
+   "Jantan beberapa jenis bermandibel panjang"
+  ],
+  "contoh": "<i>Protohermes</i> spp.",
+  "keterangan": "Larvanya predator di sungai dan bioindikator.",
+  "kunci_lanjut": null,
+  "sumber": [
+   "borror1996",
+   "gullan2014"
+  ]
+ },
+ "neuroptera": {
+  "nama": "Neuroptera",
+  "nama_lengkap": "Neuroptera",
+  "tingkat": "ordo",
+  "induk": "insecta",
+  "nama_umum": "Undur-undur, lalat sayap jala (lacewing)",
+  "label": [
+   "Holometabola",
+   "Predator"
+  ],
+  "ciri": [
+   "Sayap dengan banyak vena silang membentuk jaring",
+   "Sayap dilipat seperti atap",
+   "Larva predator dengan mandibel seperti penjepit"
+  ],
+  "contoh": "<i>Chrysoperla</i> spp. (lacewing hijau), undur-undur (Myrmeleontidae).",
+  "keterangan": "Musuh alami kutu daun, kutu kebul, dan tungau.",
+  "kunci_lanjut": null,
+  "sumber": [
+   "borror1996",
+   "gullan2014"
+  ]
+ },
+ "psocodea": {
+  "nama": "Psocodea",
+  "nama_lengkap": "Psocodea",
+  "tingkat": "ordo",
+  "induk": "insecta",
+  "nama_umum": "Kutu buku / kutu kulit kayu (psocid)",
+  "label": [
+   "Hemimetabola"
+  ],
+  "ciri": [
+   "Kecil, lunak; klipeus menggembung",
+   "Antena panjang seperti benang",
+   "Bersayap (dilipat seperti atap) atau tidak bersayap"
+  ],
+  "contoh": "<i>Liposcelis</i> spp. (di gudang dan buku).",
+  "keterangan": "Pemakan jamur dan alga; beberapa menjadi hama bahan simpan. Dulu ordo Psocoptera.",
+  "kunci_lanjut": null,
+  "sumber": [
+   "borror1996",
+   "gullan2014",
+   "misof2014"
+  ]
+ },
+ "phthiraptera": {
+  "nama": "Phthiraptera",
+  "nama_lengkap": "Phthiraptera (kutu parasit), kelompok dalam Psocodea",
+  "tingkat": "parvordo",
+  "induk": "psocodea",
+  "nama_umum": "Kutu rambut dan kutu unggas",
+  "label": [
+   "Ektoparasit"
+  ],
+  "ciri": [
+   "Pipih dorsoventral, tanpa sayap",
+   "Kaki dengan cakar pencengkeram rambut/bulu",
+   "Mata kecil atau tidak ada"
+  ],
+  "contoh": "<i>Pediculus humanus capitis</i>, kutu ayam <i>Menopon gallinae</i>.",
+  "keterangan": "Dulu dibagi menjadi Anoplura dan Mallophaga; kini masuk Psocodea karena berkerabat dekat dengan kutu buku.",
+  "kunci_lanjut": null,
+  "sumber": [
+   "borror1996",
+   "gullan2014",
+   "misof2014"
+  ]
+ },
+ "siphonaptera": {
+  "nama": "Siphonaptera",
+  "nama_lengkap": "Siphonaptera",
+  "tingkat": "ordo",
+  "induk": "insecta",
+  "nama_umum": "Pinjal",
+  "label": [
+   "Holometabola",
+   "Ektoparasit"
+  ],
+  "ciri": [
+   "Tubuh pipih lateral, keras, berduri",
+   "Kaki belakang kuat untuk melompat",
+   "Tanpa sayap; mulut menusuk-mengisap darah"
+  ],
+  "contoh": "<i>Ctenocephalides felis</i>, pinjal tikus <i>Xenopsylla cheopis</i>.",
+  "keterangan": "Vektor penyakit pes dan tifus murin.",
+  "kunci_lanjut": null,
+  "sumber": [
+   "borror1996",
+   "gullan2014"
+  ]
+ },
+ "protura": {
+  "nama": "Protura",
+  "nama_lengkap": "Protura",
+  "tingkat": "ordo",
+  "induk": "entognatha",
+  "nama_umum": "",
+  "label": [
+   "Heksapoda primitif"
+  ],
+  "ciri": [
+   "Tanpa antena dan mata",
+   "Kaki depan diangkat seperti antena",
+   "Sangat kecil, hidup di tanah"
+  ],
+  "contoh": "Famili Acerentomidae.",
+  "keterangan": "Pengurai tanah; kini sering dianggap kelas tersendiri di luar Insecta (Entognatha).",
+  "kunci_lanjut": null,
+  "sumber": [
+   "borror1996",
+   "gullan2014"
+  ]
+ },
+ "collembola": {
+  "nama": "Collembola",
+  "nama_lengkap": "Collembola",
+  "tingkat": "ordo",
+  "induk": "entognatha",
+  "nama_umum": "Ekor pegas",
+  "label": [
+   "Heksapoda primitif"
+  ],
+  "ciri": [
+   "Furkula (alat pelompat) di bawah abdomen",
+   "Tabung ventral di ruas abdomen pertama",
+   "Abdomen paling banyak 6 ruas"
+  ],
+  "contoh": "<i>Folsomia</i>, <i>Isotoma</i>.",
+  "keterangan": "Sangat melimpah di tanah; bioindikator kesehatan tanah. Kini sering dianggap kelas tersendiri (Entognatha).",
+  "kunci_lanjut": null,
+  "sumber": [
+   "borror1996",
+   "gullan2014"
+  ]
+ },
+ "diplura": {
+  "nama": "Diplura",
+  "nama_lengkap": "Diplura",
+  "tingkat": "ordo",
+  "induk": "entognatha",
+  "nama_umum": "",
+  "label": [
+   "Heksapoda primitif"
+  ],
+  "ciri": [
+   "Tanpa mata; pucat",
+   "Sepasang cersi (filamen atau capit)",
+   "Hidup di tanah dan serasah"
+  ],
+  "contoh": "Famili Japygidae, Campodeidae.",
+  "keterangan": "Kini sering dianggap kelas tersendiri (Entognatha).",
+  "kunci_lanjut": null,
+  "sumber": [
+   "borror1996",
+   "gullan2014"
+  ]
+ },
+ "archaeognatha": {
+  "nama": "Archaeognatha",
+  "nama_lengkap": "Archaeognatha",
+  "tingkat": "ordo",
+  "induk": "insecta",
+  "nama_umum": "Bristletail pelompat",
+  "label": [
+   "Ametabola"
+  ],
+  "ciri": [
+   "Mata majemuk besar bersentuhan",
+   "Tubuh silindris dengan punggung melengkung",
+   "3 filamen ekor; dapat melompat"
+  ],
+  "contoh": "Famili Machilidae, Meinertellidae.",
+  "keterangan": "Serangga primitif tidak bersayap; hidup di batu berlumut dan serasah.",
+  "kunci_lanjut": null,
+  "sumber": [
+   "borror1996",
+   "gullan2014"
+  ]
+ },
+ "zygentoma": {
+  "nama": "Zygentoma",
+  "nama_lengkap": "Zygentoma",
+  "tingkat": "ordo",
+  "induk": "insecta",
+  "nama_umum": "Gegat / ikan perak",
+  "label": [
+   "Ametabola"
+  ],
+  "ciri": [
+   "Tubuh pipih bersisik keperakan",
+   "3 filamen ekor",
+   "Mata kecil terpisah atau tidak ada"
+  ],
+  "contoh": "<i>Lepisma saccharina</i>, <i>Ctenolepisma</i>.",
+  "keterangan": "Hama kertas dan kain di rumah. Dulu digabung dengan Archaeognatha dalam ordo Thysanura.",
+  "kunci_lanjut": null,
+  "sumber": [
+   "borror1996",
+   "gullan2014"
+  ]
+ }
+}
