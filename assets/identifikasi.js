@@ -55,6 +55,12 @@ function kartuTakson(id,denganLanjut){
   if(t.ciri&&t.ciri.length)h+='<b>Ciri diagnostik:</b><ul>'+t.ciri.map(function(x){return '<li>'+x+'</li>'}).join('')+'</ul>';
   if(t.contoh)h+='<p><b>Contoh di Indonesia:</b> '+t.contoh+'</p>';
   if(t.keterangan)h+='<p>'+t.keterangan+'</p>';
+  var k=D.kamus&&D.kamus[id];
+  if(k){var KU='https://kamus.informasiserangga.com/istilah/',ch=function(a){return a.map(function(x){return '<a class="tag k" target="_blank" rel="noopener" href="'+KU+x[1]+'/">'+esc(x[0])+'</a>'}).join('')};
+    h+='<div class="kamus-hasil"><b>Di Kamus Istilah Serangga:</b> ';
+    if(k.u)h+='<a target="_blank" rel="noopener" href="'+KU+k.u+'/">arti &ldquo;'+esc(k.t)+'&rdquo; &rarr;</a>';
+    if(k.istilah.length)h+='<div class="kecil">Istilah dalam ciri diagnostik:</div><div>'+ch(k.istilah)+'</div>';
+    h+='</div>'}
   d.innerHTML=h;
   if(denganLanjut){var f=document.createElement('p');
     if(t.kunci_lanjut){var a=document.createElement('a');a.className='btn utama';a.href='#'+t.kunci_lanjut;a.textContent='Lanjutkan identifikasi '+t.nama+' →';f.appendChild(a)}
@@ -67,7 +73,7 @@ function kartuTakson(id,denganLanjut){
 el('kembali').onclick=function(){hist.pop();tampil()};
 el('ulang').onclick=function(){hist=[];tampil()};
 window.addEventListener('hashchange',function(){var cur=K?K.id+(hist.length?'/'+hist.map(function(x){return x.no+x.p}).join('.'):''):'';if(location.hash.slice(1)!==cur)bacaHash()});
-Promise.all([j('data/kunci/indeks.json'),j('data/takson.json'),j('data/pustaka.json')]).then(function(r){
-  D.indeks=r[0];D.takson=r[1];D.pustaka=r[2];return bacaHash();
+Promise.all([j('data/kunci/indeks.json'),j('data/takson.json'),j('data/pustaka.json'),j('data/kamus.json').catch(function(){return {}})]).then(function(r){
+  D.indeks=r[0];D.takson=r[1];D.pustaka=r[2];D.kamus=r[3];return bacaHash();
 }).catch(function(e){el('tampilan').textContent='Gagal memuat data kunci ('+e.message+'). Muat ulang halaman.'});
 })();
