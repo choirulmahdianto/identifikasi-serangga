@@ -14,7 +14,8 @@
   "kunci_lanjut": null,
   "sumber": [
    "gullan2014"
-  ]
+  ],
+  "kamus": "Artropoda nonserangga"
  },
  "diptera": {
   "nama": "Diptera",
@@ -173,7 +174,8 @@
   "sumber": [
    "borror1996",
    "gullan2014"
-  ]
+  ],
+  "kamus": "Phasmatodea"
  },
  "blattodea": {
   "nama": "Blattodea",
