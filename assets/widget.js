@@ -26,7 +26,7 @@ var st=document.createElement('style');st.textContent=css;document.head.appendCh
 w.innerHTML='<div class="kid-t">Identifikasi Serangga</div><div class="kid-s">Kunci determinasi dikotom: jawab dua pilihan sampai ketemu ordonya.</div>'+
  '<div class="kid-bar"><span id="kid-l">Memuat...</span><span><a id="kid-b" class="off">&larr; Kembali</a><a id="kid-u" class="off">&#8634; Ulang</a></span></div><div id="kid-v"></div>'+
  '<div class="kid-f">Berdasarkan Borror dkk. &amp; Gullan &amp; Cranston. <a href="'+SRC+'" target="_blank" rel="noopener">Versi lengkap &rarr;</a></div>';
-var K=null,T=null,hist=[],v=document.getElementById('kid-v'),lab=document.getElementById('kid-l'),bb=document.getElementById('kid-b'),bu=document.getElementById('kid-u');
+var K=null,T=null,KM={},hist=[],v=document.getElementById('kid-v'),lab=document.getElementById('kid-l'),bb=document.getElementById('kid-b'),bu=document.getElementById('kid-u');
 function esc(s){return String(s==null?'':s).replace(/&/g,'&amp;').replace(/</g,'&lt;').replace(/>/g,'&gt;')}
 function cp(no){for(var i=0;i<K.couplet.length;i++)if(K.couplet[i].no===no)return K.couplet[i]}
 function jalur(){return SRC+'#'+K.id+(hist.length?'/'+hist.map(function(h){return h.no+h.p}).join('.'):'')}
@@ -40,6 +40,7 @@ function show(){
     if(t.ciri&&t.ciri.length)h+='<ul>'+t.ciri.map(function(x){return '<li>'+x+'</li>'}).join('')+'</ul>';
     else if(t.keterangan)h+='<p style="font-size:12px;margin:4px 0 8px">'+t.keterangan+'</p>';
     if(t.tingkat!=='catatan')h+='<a class="kid-btn" target="_blank" rel="noopener" href="'+SRC+'takson/'+res+'.html">Detail '+esc(t.nama)+'</a>';
+    var km=KM[res];if(km&&km.u)h+='<a class="kid-btn l" target="_blank" rel="noopener" href="https://kamus.informasiserangga.com/istilah/'+km.u+'/">Arti di Kamus</a>';
     h+='<a class="kid-btn l" target="_blank" rel="noopener" href="'+jalur()+'">Lihat jalur</a></div>';
     v.innerHTML=h;return}
   var c=cp(no);lab.textContent='Langkah '+(hist.length+1)+' • couplet '+c.no;
@@ -49,7 +50,7 @@ function show(){
 }
 bb.onclick=function(){if(hist.length){hist.pop();show()}};
 bu.onclick=function(){hist=[];show()};
-Promise.all([fetch(SRC+'data/kunci/'+KID+'.json').then(function(r){return r.json()}),fetch(SRC+'data/takson.json').then(function(r){return r.json()})])
-.then(function(r){K=r[0];T=r[1];show()})
+Promise.all([fetch(SRC+'data/kunci/'+KID+'.json').then(function(r){return r.json()}),fetch(SRC+'data/takson.json').then(function(r){return r.json()}),fetch(SRC+'data/kamus.json').then(function(r){return r.ok?r.json():{}}).catch(function(){return {}})])
+.then(function(r){K=r[0];T=r[1];KM=r[2]||{};show()})
 .catch(function(){lab.textContent='';v.innerHTML='<a class="kid-btn" href="'+SRC+'">Buka alat identifikasi &rarr;</a>'});
 })();
