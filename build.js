@@ -65,6 +65,46 @@ const salin = (a, b) => {
 };
 for (const f of ['index.html', 'CNAME', 'assets', 'data']) salin(f, path.join(OUT, f));
 
+/* ---------- Tautan ke Kamus Istilah Serangga ----------
+   Data kamus diambil saat build dari situs kamus (atau dari berkas lokal lewat variabel KAMUS_DATA).
+   Bila kamus tidak dapat dimuat, situs tetap dibangun tanpa tautan kamus. */
+const KAMUS = 'https://kamus.informasiserangga.com/';
+let kamusData = null;
+try {
+  kamusData = process.env.KAMUS_DATA ? baca(process.env.KAMUS_DATA)
+    : JSON.parse(require('child_process').execFileSync('curl', ['-sfL', '--max-time', '60', KAMUS + 'data/istilah.json'], { encoding: 'utf8', maxBuffer: 1e8 }));
+} catch (e) { console.warn('Peringatan: data kamus tidak dapat dimuat, tautan kamus dilewati.'); }
+const normK = s => String(s || '').toLowerCase().normalize('NFD').replace(/[\u0300-\u036f]/g, '');
+const kamusNama = new Map();   // nama huruf kecil -> {t, u, k}
+if (kamusData) for (const r of kamusData.istilah) kamusNama.set(normK(r[0]), { t: r[0], u: r[5], k: r[2] });
+const urlKamus = u => `${KAMUS}istilah/${u}/`;
+// istilah morfologi/perkembangan/taksonomi yang dicari di dalam teks ciri diagnostik
+const UMUM = new Set(['Spesies', 'Genus', 'Famili', 'Ordo', 'Takson', 'Taksonomi', 'Klasifikasi', 'Subordo', 'Superordo', 'Infraordo', 'Superfamili', 'Subfamili', 'Tribus', 'Subgenus', 'Subspesies', 'Morf', 'Homonim', 'Holotipe', 'Paratipe']);
+const kandidat = [...kamusNama.values()].filter(x => x.t.length >= 4 && !/[()]/.test(x.t) && ('AMF'.includes(x.k) || (x.k === 'T' && /^[A-Z][a-z]+$/.test(x.t) && !UMUM.has(x.t))))
+  .sort((a, b) => b.t.length - a.t.length)
+  .map(x => ({ ...x, re: new RegExp('(^|[^a-z0-9])' + normK(x.t).replace(/[.*+?^${}()|[\]\\]/g, '\\$&') + '($|[^a-z0-9])') }));
+const kamusTakson = {};
+for (const [id, t] of Object.entries(takson)) {
+  const utama = kamusNama.get(normK(t.kamus || t.nama)) || kamusNama.get(normK(String(t.nama_lengkap || '').split(/[ (,]/)[0]));
+  let sisa = normK([...(t.ciri || []), t.keterangan || ''].join(' ').replace(/<[^>]+>/g, ' '));
+  const istilah = [];
+  for (const x of kandidat) {
+    if (istilah.length >= 10) break;
+    if (utama && x.u === utama.u) continue;
+    if (x.re.test(sisa)) { istilah.push([x.t, x.u]); sisa = sisa.replace(x.re, '$1 $2'); }
+  }
+  const label = (t.label || []).map(l => kamusNama.get(normK(l))).filter(Boolean).map(x => [x.t, x.u]);
+  if (utama || istilah.length || label.length) kamusTakson[id] = { u: utama ? utama.u : null, t: utama ? utama.t : null, istilah, label };
+}
+fs.writeFileSync(path.join(OUT, 'data', 'kamus.json'), JSON.stringify(kamusTakson));
+const tautanKamus = id => {
+  const k = kamusTakson[id]; if (!k) return '';
+  return `<div class="kartu kamus"><b>Di Kamus Istilah Serangga:</b>
+${k.u ? `<p><a class="btn" href="${urlKamus(k.u)}">Arti &ldquo;${esc(k.t)}&rdquo; di Kamus &rarr;</a></p>` : ''}
+${k.istilah.length ? `<p class="kecil">Istilah dalam ciri diagnostik:</p><div>${k.istilah.map(([n, u]) => `<a class="tag k" href="${urlKamus(u)}">${esc(n)}</a>`).join('')}</div>` : ''}
+${k.label.length ? `<p class="kecil">Istilah terkait:</p><div>${k.label.map(([n, u]) => `<a class="tag k" href="${urlKamus(u)}">${esc(n)}</a>`).join('')}</div>` : ''}</div>`;
+};
+
 /* ---------- Halaman per takson ---------- */
 const esc = s => String(s ?? '').replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;').replace(/"/g, '&quot;');
 const teks = s => String(s ?? '').replace(/<[^>]+>/g, '');
@@ -93,6 +133,7 @@ ${t.contoh ? `<p><b>Contoh di Indonesia:</b> ${t.contoh}</p>` : ''}${t.keteranga
 ${anak.length ? `<p><b>Kelompok di dalamnya:</b> ${anak.map(([a, x]) => `<a href="${a}.html">${esc(x.nama)}</a>`).join(', ')}</p>` : ''}
 <p>${t.kunci_lanjut ? `<a class="btn utama" href="../#${t.kunci_lanjut}">Identifikasi lebih lanjut &rarr;</a>` : `<span class="kecil">Kunci famili/genus/spesies untuk ${esc(t.nama)} sedang disusun.</span>`}</p>
 </div>
+${tautanKamus(id)}
 <div class="kartu"><b>Sumber:</b><ol class="pustaka">${(t.sumber || []).map(s => `<li>${esc(pustaka[s])}</li>`).join('')}</ol></div>`;
   fs.writeFileSync(path.join(OUT, 'takson', id + '.html'),
     kerangka(`${t.nama}${t.nama_umum ? ' (' + t.nama_umum + ')' : ''}`,
@@ -109,4 +150,4 @@ fs.writeFileSync(path.join(OUT, 'sitemap.xml'), `<?xml version="1.0" encoding="U
 fs.writeFileSync(path.join(OUT, 'robots.txt'), `User-agent: *\nAllow: /\nSitemap: ${SITE}sitemap.xml\n`);
 
 const jml = Object.values(kunci).reduce((n, k) => n + k.couplet.length, 0);
-console.log(`OK: ${Object.keys(kunci).length} kunci, ${jml} couplet, ${daftar.length} halaman takson -> ${OUT}/`);
+console.log(`OK: ${Object.keys(kunci).length} kunci, ${jml} couplet, ${daftar.length} halaman takson, ${Object.keys(kamusTakson).length} takson bertaut ke kamus -> ${OUT}/`);
