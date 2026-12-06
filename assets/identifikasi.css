@@ -30,3 +30,7 @@ a{color:var(--a)}
 details summary{cursor:pointer;color:var(--h);font-weight:bold}
 .kecil{font-size:.85em;color:var(--m)}
 footer{text-align:center;font-size:.85em;color:var(--m);padding:20px}
+.tag.k{background:var(--l);color:var(--h);border:1px solid var(--b);text-decoration:none}
+.tag.k:hover{background:var(--b)}
+.kartu.kamus{border-left:4px solid var(--a)}
+.kamus-hasil{margin:10px 0;padding:8px 10px;background:var(--l);border-radius:8px}
