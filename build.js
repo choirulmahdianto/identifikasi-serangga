@@ -114,7 +114,7 @@ const kerangka = (judul, deskripsi, kanonik, isi) => `<!DOCTYPE html>
 <title>${esc(judul)} - Identifikasi Serangga</title>
 <meta name="description" content="${esc(deskripsi)}">
 <link rel="canonical" href="${kanonik}">
-<link rel="stylesheet" href="../assets/identifikasi.css"></head>
+<link rel="stylesheet" href="../assets/identifikasi.css"><script async src="https://www.googletagmanager.com/gtag/js?id=G-EWTCLJL9SD"></script><script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}gtag('js',new Date());gtag('config','G-EWTCLJL9SD');</script></head>
 <body><header class="top"><div class="in"><h1>Identifikasi Serangga</h1>
 <nav><a href="../">Mulai identifikasi</a><a href="./">Daftar takson</a><a href="https://www.informasiserangga.com/">Informasi Serangga</a><a href="https://kamus.informasiserangga.com/">Kamus Istilah</a></nav></div></header>
 <main class="wrap">${isi}</main>
