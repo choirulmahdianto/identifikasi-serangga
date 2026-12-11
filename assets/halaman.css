@@ -1,0 +1,34 @@
+/* Gaya halaman Blogger "Identifikasi Serangga" - semua aturan dibatasi di #identifikasi-serangga agar tidak bentrok dengan tema blog. (c) Choirul Mahdianto */
+#identifikasi-serangga{--h:#2f5d3a;--a:#3f7a4d;--l:#eef5ef;--b:#d6e4d8;--t:#1f2a22;--m:#5f6b62;font-family:Arial,Helvetica,sans-serif;color:var(--t);line-height:1.6;text-align:left}
+#identifikasi-serangga *{box-sizing:border-box}
+#identifikasi-serangga a{color:var(--a)}
+#identifikasi-serangga .is-head h2{font-family:Georgia,serif;color:var(--h);margin:0 0 4px}
+#identifikasi-serangga .is-head p{margin:0 0 14px;color:var(--m)}
+#identifikasi-serangga .kartu{background:#fff;border:1px solid var(--b);border-radius:12px;padding:16px 18px;margin-bottom:16px}
+#identifikasi-serangga .catatan{font-size:.88em;color:var(--m);background:#fffbe8;border-left:4px solid #e0b100;padding:8px 10px;border-radius:6px;margin:0 0 14px}
+#identifikasi-serangga .bar{display:flex;flex-wrap:wrap;gap:8px;align-items:center;justify-content:space-between;margin-bottom:12px;font-size:.88em;color:var(--m)}
+#identifikasi-serangga .btn{border:1px solid var(--a);background:#fff;color:var(--h);padding:6px 12px;border-radius:8px;cursor:pointer;font:inherit;font-size:.9em;text-decoration:none;display:inline-block;line-height:1.4}
+#identifikasi-serangga .btn:hover{background:var(--l)}
+#identifikasi-serangga .btn:disabled{opacity:.4;cursor:default}
+#identifikasi-serangga .btn.utama{background:var(--h);color:#fff}
+#identifikasi-serangga .tanya{font-weight:bold;color:var(--h);margin:4px 0 10px}
+#identifikasi-serangga .opsi{display:block;width:100%;text-align:left;border:1px solid var(--b);background:var(--l);border-radius:10px;padding:12px 14px;margin:0 0 10px;cursor:pointer;font:inherit;color:var(--t);line-height:1.5}
+#identifikasi-serangga .opsi:hover,#identifikasi-serangga .opsi:focus{border-color:var(--a);background:#e2efe4;outline:none}
+#identifikasi-serangga .opsi b{color:var(--h)}
+#identifikasi-serangga .opsi.bergambar{display:flex;gap:14px;align-items:center}
+#identifikasi-serangga .opsi-gambar{flex:0 0 auto;width:240px;max-width:42%;height:auto;background:#fff;border:1px solid var(--b);border-radius:8px;margin:0;padding:0;box-shadow:none}
+#identifikasi-serangga .opsi-teks{flex:1 1 auto}
+#identifikasi-serangga .hasil{border:2px solid var(--a);border-radius:12px;padding:16px;background:var(--l)}
+#identifikasi-serangga .hasil h2,#identifikasi-serangga .hasil h3{margin:0;color:var(--h);font-family:Georgia,serif}
+#identifikasi-serangga .hasil ul{margin:4px 0 10px 18px;padding:0}
+#identifikasi-serangga .sub{font-style:italic;color:var(--m);margin:2px 0 10px}
+#identifikasi-serangga .tag{display:inline-block;background:var(--h);color:#fff;border-radius:20px;padding:2px 10px;font-size:.8em;margin:0 6px 6px 0;text-decoration:none}
+#identifikasi-serangga .tag.k{background:var(--l);color:var(--h);border:1px solid var(--b)}
+#identifikasi-serangga .tag.k:hover{background:var(--b)}
+#identifikasi-serangga .kamus-hasil{margin:10px 0;padding:8px 10px;background:#fff;border-radius:8px}
+#identifikasi-serangga .jalur{font-size:.85em;background:#fafafa;border:1px dashed var(--b);border-radius:8px;padding:8px 10px;margin-top:12px}
+#identifikasi-serangga .jalur ol{margin:4px 0 0 18px;padding:0}
+#identifikasi-serangga .pustaka li{margin-bottom:6px;font-size:.9em}
+#identifikasi-serangga details summary{cursor:pointer;color:var(--h);font-weight:bold}
+#identifikasi-serangga .kecil{font-size:.85em;color:var(--m)}
+@media (max-width:560px){#identifikasi-serangga .opsi.bergambar{display:block}#identifikasi-serangga .opsi-gambar{display:block;width:100%;max-width:320px;margin:0 auto 8px}}

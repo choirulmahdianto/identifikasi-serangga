@@ -48,6 +48,8 @@ Kunci objek = id takson (huruf kecil, tanda hubung). Contoh spesies:
 }
 ```
 
+Setiap pilihan boleh punya `"gambar": "1a.svg"` (berkas di `assets/gambar/<id-kunci>/`): gambar garis hitam putih 240×160 yang menyorot bagian tubuh yang dimaksud. Build gagal bila berkasnya tidak ada.
+
 Aturan setiap pilihan: punya **tepat satu** dari `ke` (nomor couplet berikutnya) atau `takson` (hasil akhir). `build.js` menolak kunci bila couplet tidak terjangkau, ada siklus, nomor ganda, atau takson/pustaka belum terdaftar.
 
 ## 3. Pustaka (`data/pustaka.json`)

@@ -32,6 +32,7 @@ for (const id in kunci) {
       if (!o || !o.teks) { galat.push(`${id}: couplet ${c.no}${s} tanpa teks`); continue; }
       if (!!o.ke === !!o.takson) galat.push(`${id}: couplet ${c.no}${s} harus punya tepat satu dari "ke" atau "takson"`);
       if (o.takson && !takson[o.takson]) galat.push(`${id}: couplet ${c.no}${s} merujuk takson "${o.takson}" yang tidak ada di takson.json`);
+      if (o.gambar && !fs.existsSync(`assets/gambar/${id}/${o.gambar}`)) galat.push(`${id}: couplet ${c.no}${s} memakai gambar assets/gambar/${id}/${o.gambar} yang tidak ada`);
     }
   }
   for (const c of k.couplet) for (const s of ['a', 'b']) {

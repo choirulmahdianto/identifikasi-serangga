@@ -23,11 +23,13 @@
    "tanya": "Periksa jumlah kaki dan pembagian tubuh.",
    "a": {
     "teks": "Kaki 3 pasang (6 kaki); tubuh terbagi 3: kepala, toraks, abdomen; antena 1 pasang atau tidak ada.",
-    "ke": "2"
+    "ke": "2",
+    "gambar": "1a.svg"
    },
    "b": {
     "teks": "Kaki 4 pasang atau lebih; atau tubuh hanya 2 bagian; atau antena 2 pasang.",
-    "takson": "bukan-serangga"
+    "takson": "bukan-serangga",
+    "gambar": "1b.svg"
    }
   },
   {
@@ -35,11 +37,13 @@
    "tanya": "Apakah serangga bersayap?",
    "a": {
     "teks": "Bersayap dan sayap berkembang baik (termasuk sayap depan keras yang menutupi sayap belakang).",
-    "ke": "3"
+    "ke": "3",
+    "gambar": "2a.svg"
    },
    "b": {
     "teks": "Tidak bersayap, atau sayap sangat pendek/rudimenter dan tidak dapat dipakai terbang.",
-    "ke": "23"
+    "ke": "23",
+    "gambar": "2b.svg"
    }
   },
   {
@@ -47,11 +51,13 @@
    "tanya": "Berapa pasang sayap?",
    "a": {
     "teks": "Hanya 1 pasang sayap; sayap belakang berubah menjadi <b>halter</b> (tonjolan kecil seperti gada).",
-    "takson": "diptera"
+    "takson": "diptera",
+    "gambar": "3a.svg"
    },
    "b": {
     "teks": "2 pasang sayap (sayap depan bisa keras dan menutupi sayap belakang).",
-    "ke": "4"
+    "ke": "4",
+    "gambar": "3b.svg"
    }
   },
   {
@@ -59,11 +65,13 @@
    "tanya": "Bandingkan tekstur sayap depan dan sayap belakang.",
    "a": {
     "teks": "Sayap depan menebal atau mengeras, setidaknya sebagian, sehingga berbeda dari sayap belakang yang tipis bermembran.",
-    "ke": "5"
+    "ke": "5",
+    "gambar": "4a.svg"
    },
    "b": {
     "teks": "Kedua pasang sayap tipis bermembran (tembus cahaya atau bersisik), teksturnya serupa.",
-    "ke": "11"
+    "ke": "11",
+    "gambar": "4b.svg"
    }
   },
   {
@@ -71,11 +79,13 @@
    "tanya": "Perhatikan sayap depan.",
    "a": {
     "teks": "Sayap depan keras seluruhnya tanpa vena (<b>elitra</b>), bertemu lurus di garis tengah punggung.",
-    "ke": "6"
+    "ke": "6",
+    "gambar": "5a.svg"
    },
    "b": {
     "teks": "Sayap depan seperti kulit/perkamen dengan vena terlihat (<b>tegmina</b>), atau pangkalnya keras dan ujungnya bermembran (<b>hemelitra</b>).",
-    "ke": "7"
+    "ke": "7",
+    "gambar": "5b.svg"
    }
   },
   {
@@ -83,11 +93,13 @@
    "tanya": "Perhatikan ujung abdomen.",
    "a": {
     "teks": "Ujung abdomen dengan sepasang <b>capit</b> (cersi berbentuk forsep); elitra pendek sehingga sebagian besar abdomen terbuka.",
-    "takson": "dermaptera"
+    "takson": "dermaptera",
+    "gambar": "6a.svg"
    },
    "b": {
     "teks": "Tanpa capit di ujung abdomen; elitra biasanya menutupi sebagian besar abdomen.",
-    "takson": "coleoptera"
+    "takson": "coleoptera",
+    "gambar": "6b.svg"
    }
   },
   {
@@ -95,11 +107,13 @@
    "tanya": "Periksa tipe alat mulut (lihat dari samping/bawah kepala).",
    "a": {
     "teks": "Alat mulut berupa <b>paruh</b> (rostrum) beruas, seperti jarum, untuk menusuk dan mengisap.",
-    "takson": "hemiptera"
+    "takson": "hemiptera",
+    "gambar": "7a.svg"
    },
    "b": {
     "teks": "Alat mulut menggigit-mengunyah (ada mandibel).",
-    "ke": "8"
+    "ke": "8",
+    "gambar": "7b.svg"
    }
   },
   {
@@ -107,11 +121,13 @@
    "tanya": "Periksa kaki.",
    "a": {
     "teks": "Femur kaki belakang membesar untuk melompat, ATAU kaki depan melebar bergerigi untuk menggali (anjing tanah).",
-    "takson": "orthoptera"
+    "takson": "orthoptera",
+    "gambar": "8a.svg"
    },
    "b": {
     "teks": "Kaki belakang tidak membesar dan kaki depan bukan penggali.",
-    "ke": "9"
+    "ke": "9",
+    "gambar": "8b.svg"
    }
   },
   {
@@ -119,11 +135,13 @@
    "tanya": "Periksa kaki depan dan protoraks.",
    "a": {
     "teks": "Kaki depan <b>raptorial</b> (besar, berduri, untuk menangkap mangsa); protoraks memanjang; kepala segitiga dapat berputar.",
-    "takson": "mantodea"
+    "takson": "mantodea",
+    "gambar": "9a.svg"
    },
    "b": {
     "teks": "Kaki depan biasa (untuk berjalan).",
-    "ke": "10"
+    "ke": "10",
+    "gambar": "9b.svg"
    }
   },
   {
@@ -131,11 +149,13 @@
    "tanya": "Perhatikan bentuk tubuh.",
    "a": {
     "teks": "Tubuh sangat panjang dan ramping menyerupai ranting, atau pipih lebar menyerupai daun.",
-    "takson": "phasmida"
+    "takson": "phasmida",
+    "gambar": "10a.svg"
    },
    "b": {
     "teks": "Tubuh pipih oval; <b>pronotum</b> lebar menutupi sebagian besar kepala dari atas; antena panjang seperti benang.",
-    "takson": "blattodea"
+    "takson": "blattodea",
+    "gambar": "10b.svg"
    }
   },
   {
@@ -143,11 +163,13 @@
    "tanya": "Perhatikan permukaan sayap (gosok perlahan atau lihat dengan lup).",
    "a": {
     "teks": "Sayap tertutup <b>sisik</b> halus yang mudah lepas seperti debu; alat mulut berupa belalai menggulung (jika ada).",
-    "takson": "lepidoptera"
+    "takson": "lepidoptera",
+    "gambar": "11a.svg"
    },
    "b": {
     "teks": "Sayap tanpa sisik (bisa berambut atau gundul).",
-    "ke": "12"
+    "ke": "12",
+    "gambar": "11b.svg"
    }
   },
   {
@@ -155,11 +177,13 @@
    "tanya": "Perhatikan ukuran dan tepi sayap.",
    "a": {
     "teks": "Serangga sangat kecil (umumnya < 3 mm), ramping; sayap sangat sempit dengan <b>rumbai rambut panjang</b> di tepinya.",
-    "takson": "thysanoptera"
+    "takson": "thysanoptera",
+    "gambar": "12a.svg"
    },
    "b": {
     "teks": "Sayap tidak berbentuk pita sempit berumbai.",
-    "ke": "13"
+    "ke": "13",
+    "gambar": "12b.svg"
    }
   },
   {
@@ -167,11 +191,13 @@
    "tanya": "Periksa alat mulut.",
    "a": {
     "teks": "Alat mulut berupa <b>paruh</b> menusuk-mengisap yang muncul dari bagian bawah/belakang kepala.",
-    "takson": "hemiptera"
+    "takson": "hemiptera",
+    "gambar": "13a.svg"
    },
    "b": {
     "teks": "Alat mulut lain (menggigit-mengunyah, menjilat, atau mereduksi).",
-    "ke": "14"
+    "ke": "14",
+    "gambar": "13b.svg"
    }
   },
   {
@@ -179,11 +205,13 @@
    "tanya": "Perhatikan antena dan mata.",
    "a": {
     "teks": "Antena sangat pendek seperti bulu kaku, tidak mencolok; mata majemuk sangat besar.",
-    "ke": "15"
+    "ke": "15",
+    "gambar": "14a.svg"
    },
    "b": {
     "teks": "Antena jelas terlihat, cukup panjang.",
-    "ke": "16"
+    "ke": "16",
+    "gambar": "14b.svg"
    }
   },
   {
@@ -191,11 +219,13 @@
    "tanya": "Perhatikan ujung abdomen dan posisi sayap saat hinggap.",
    "a": {
     "teks": "Abdomen panjang ramping tanpa filamen ekor panjang; sayap dengan banyak vena dan <b>nodus</b> (lekuk) di tepi depan; sayap belakang kira-kira sama besar dengan sayap depan.",
-    "takson": "odonata"
+    "takson": "odonata",
+    "gambar": "15a.svg"
    },
    "b": {
     "teks": "Ujung abdomen dengan 2–3 <b>filamen ekor</b> panjang; sayap ditegakkan di atas punggung; sayap belakang jauh lebih kecil.",
-    "takson": "ephemeroptera"
+    "takson": "ephemeroptera",
+    "gambar": "15b.svg"
    }
   },
   {
@@ -203,11 +233,13 @@
    "tanya": "Bandingkan ukuran dan bentuk sayap depan dan belakang.",
    "a": {
     "teks": "Kedua pasang sayap hampir sama ukuran dan bentuknya, panjang melebihi abdomen, mudah patah di pangkal; antena seperti untaian manik-manik (laron).",
-    "takson": "isoptera"
+    "takson": "isoptera",
+    "gambar": "16a.svg"
    },
    "b": {
     "teks": "Sayap depan dan belakang berbeda ukuran atau bentuk.",
-    "ke": "17"
+    "ke": "17",
+    "gambar": "16b.svg"
    }
   },
   {
@@ -215,11 +247,13 @@
    "tanya": "Perhatikan rambut pada sayap.",
    "a": {
     "teks": "Sayap tertutup <b>rambut</b> halus (bukan sisik); sayap dilipat seperti atap; antena panjang; tampak seperti ngengat kecil.",
-    "takson": "trichoptera"
+    "takson": "trichoptera",
+    "gambar": "17a.svg"
    },
    "b": {
     "teks": "Sayap gundul atau hanya berambut sangat jarang.",
-    "ke": "18"
+    "ke": "18",
+    "gambar": "17b.svg"
    }
   },
   {
@@ -227,11 +261,13 @@
    "tanya": "Perhatikan pinggang dan kaitan sayap.",
    "a": {
     "teks": "Sayap belakang lebih kecil dan terkait ke sayap depan; vena sedikit; sering ada <b>pinggang ramping</b> antara toraks dan abdomen; betina sering bersengat atau berovipositor.",
-    "takson": "hymenoptera"
+    "takson": "hymenoptera",
+    "gambar": "18a.svg"
    },
    "b": {
     "teks": "Tanpa kombinasi ciri di atas.",
-    "ke": "19"
+    "ke": "19",
+    "gambar": "18b.svg"
    }
   },
   {
@@ -239,11 +275,13 @@
    "tanya": "Perhatikan ujung abdomen dan cara melipat sayap.",
    "a": {
     "teks": "Ujung abdomen dengan sepasang <b>cersi</b>; sayap dilipat rata di atas punggung; sayap belakang dengan lobus anal lebar; dekat sungai berarus.",
-    "takson": "plecoptera"
+    "takson": "plecoptera",
+    "gambar": "19a.svg"
    },
    "b": {
     "teks": "Tanpa cersi yang jelas.",
-    "ke": "20"
+    "ke": "20",
+    "gambar": "19b.svg"
    }
   },
   {
@@ -251,11 +289,13 @@
    "tanya": "Perhatikan bentuk kepala.",
    "a": {
     "teks": "Kepala memanjang ke bawah membentuk <b>moncong</b> dengan alat mulut pengunyah di ujungnya.",
-    "takson": "mecoptera"
+    "takson": "mecoptera",
+    "gambar": "20a.svg"
    },
    "b": {
     "teks": "Kepala tidak bermoncong.",
-    "ke": "21"
+    "ke": "21",
+    "gambar": "20b.svg"
    }
   },
   {
@@ -263,11 +303,13 @@
    "tanya": "Perhatikan venasi sayap dan ukuran tubuh.",
    "a": {
     "teks": "Sayap dengan <b>banyak vena silang</b> membentuk jaring halus; ukuran sedang sampai besar.",
-    "ke": "22"
+    "ke": "22",
+    "gambar": "21a.svg"
    },
    "b": {
     "teks": "Serangga kecil (umumnya < 6 mm), bertubuh lunak; vena sayap sedikit; bagian depan kepala (klipeus) menggembung; sayap dilipat seperti atap.",
-    "takson": "psocodea"
+    "takson": "psocodea",
+    "gambar": "21b.svg"
    }
   },
   {
@@ -275,11 +317,13 @@
    "tanya": "Perhatikan sayap belakang dan mandibel.",
    "a": {
     "teks": "Tubuh besar; sayap belakang dengan area anal lebar yang terlipat; mandibel sering besar; larva hidup di air.",
-    "takson": "megaloptera"
+    "takson": "megaloptera",
+    "gambar": "22a.svg"
    },
    "b": {
     "teks": "Tubuh ramping lunak; area anal sayap belakang tidak lebar; sayap dilipat seperti atap.",
-    "takson": "neuroptera"
+    "takson": "neuroptera",
+    "gambar": "22b.svg"
    }
   },
   {
@@ -287,11 +331,13 @@
    "tanya": "Periksa antena.",
    "a": {
     "teks": "Tidak berantena; sangat kecil (< 2 mm), pucat; kaki depan diangkat ke depan seperti antena; di tanah/serasah.",
-    "takson": "protura"
+    "takson": "protura",
+    "gambar": "23a.svg"
    },
    "b": {
     "teks": "Antena ada.",
-    "ke": "24"
+    "ke": "24",
+    "gambar": "23b.svg"
    }
   },
   {
@@ -299,11 +345,13 @@
    "tanya": "Periksa bagian bawah abdomen.",
    "a": {
     "teks": "Kecil (umumnya < 6 mm); abdomen paling banyak 6 ruas, dengan <b>furkula</b> (alat pelompat) di bawah dan/atau tabung ventral di ruas pertama.",
-    "takson": "collembola"
+    "takson": "collembola",
+    "gambar": "24a.svg"
    },
    "b": {
     "teks": "Tanpa furkula; abdomen lebih dari 6 ruas.",
-    "ke": "25"
+    "ke": "25",
+    "gambar": "24b.svg"
    }
   },
   {
@@ -311,11 +359,13 @@
    "tanya": "Perhatikan ujung abdomen.",
    "a": {
     "teks": "Ujung abdomen dengan <b>3 filamen ekor</b> panjang.",
-    "ke": "26"
+    "ke": "26",
+    "gambar": "25a.svg"
    },
    "b": {
     "teks": "Ujung abdomen tidak berfilamen tiga.",
-    "ke": "27"
+    "ke": "27",
+    "gambar": "25b.svg"
    }
   },
   {
@@ -323,11 +373,13 @@
    "tanya": "Perhatikan mata dan bentuk tubuh.",
    "a": {
     "teks": "Mata majemuk besar bersentuhan di tengah kepala; tubuh silindris, punggung melengkung; dapat melompat.",
-    "takson": "archaeognatha"
+    "takson": "archaeognatha",
+    "gambar": "26a.svg"
    },
    "b": {
     "teks": "Mata kecil terpisah atau tidak ada; tubuh pipih, sering bersisik keperakan (gegat).",
-    "takson": "zygentoma"
+    "takson": "zygentoma",
+    "gambar": "26b.svg"
    }
   },
   {
@@ -335,11 +387,13 @@
    "tanya": "Perhatikan ujung abdomen.",
    "a": {
     "teks": "Ujung abdomen dengan sepasang <b>cersi</b> (berupa capit atau 2 filamen).",
-    "ke": "28"
+    "ke": "28",
+    "gambar": "27a.svg"
    },
    "b": {
     "teks": "Tanpa cersi yang mencolok.",
-    "ke": "29"
+    "ke": "29",
+    "gambar": "27b.svg"
    }
   },
   {
@@ -347,11 +401,13 @@
    "tanya": "Perhatikan mata dan warna tubuh.",
    "a": {
     "teks": "Tanpa mata; tubuh pucat keputihan, kecil; hidup di tanah.",
-    "takson": "diplura"
+    "takson": "diplura",
+    "gambar": "28a.svg"
    },
    "b": {
     "teks": "Bermata; tubuh coklat kehitaman; cersi berbentuk capit kuat.",
-    "takson": "dermaptera"
+    "takson": "dermaptera",
+    "gambar": "28b.svg"
    }
   },
   {
@@ -359,11 +415,13 @@
    "tanya": "Perhatikan bentuk tubuh dan cara hidup.",
    "a": {
     "teks": "Tubuh pipih <b>dari samping</b> (lateral), keras, berduri ke belakang; kaki belakang kuat untuk melompat; mengisap darah hewan.",
-    "takson": "siphonaptera"
+    "takson": "siphonaptera",
+    "gambar": "29a.svg"
    },
    "b": {
     "teks": "Tidak seperti di atas.",
-    "ke": "30"
+    "ke": "30",
+    "gambar": "29b.svg"
    }
   },
   {
@@ -371,11 +429,13 @@
    "tanya": "Perhatikan bentuk tubuh dan cara hidup.",
    "a": {
     "teks": "Tubuh pipih <b>dari atas</b> (dorsoventral), kecil; ektoparasit menempel pada rambut/bulu hewan atau manusia; kaki bercakar pencengkeram.",
-    "takson": "phthiraptera"
+    "takson": "phthiraptera",
+    "gambar": "30a.svg"
    },
    "b": {
     "teks": "Bukan ektoparasit pipih.",
-    "ke": "31"
+    "ke": "31",
+    "gambar": "30b.svg"
    }
   },
   {
@@ -383,11 +443,13 @@
    "tanya": "Perhatikan pinggang dan antena.",
    "a": {
     "teks": "Ada <b>pinggang ramping</b> (petiolus) dengan 1–2 ruas berbuku; antena menyiku.",
-    "takson": "hymenoptera"
+    "takson": "hymenoptera",
+    "gambar": "31a.svg"
    },
    "b": {
     "teks": "Tanpa petiolus berbuku.",
-    "ke": "32"
+    "ke": "32",
+    "gambar": "31b.svg"
    }
   },
   {
@@ -395,11 +457,13 @@
    "tanya": "Perhatikan ukuran dan ujung abdomen.",
    "a": {
     "teks": "Sangat kecil (< 3 mm), ramping memanjang; alat mulut berupa kerucut pendek; ujung abdomen meruncing.",
-    "takson": "thysanoptera"
+    "takson": "thysanoptera",
+    "gambar": "32a.svg"
    },
    "b": {
     "teks": "Tidak seperti di atas.",
-    "ke": "33"
+    "ke": "33",
+    "gambar": "32b.svg"
    }
   },
   {
@@ -407,11 +471,13 @@
    "tanya": "Periksa alat mulut.",
    "a": {
     "teks": "Alat mulut berupa <b>paruh</b> beruas untuk menusuk-mengisap (mis. kutu daun, kutu putih, kepinding).",
-    "takson": "hemiptera"
+    "takson": "hemiptera",
+    "gambar": "33a.svg"
    },
    "b": {
     "teks": "Alat mulut menggigit-mengunyah.",
-    "ke": "34"
+    "ke": "34",
+    "gambar": "33b.svg"
    }
   },
   {
@@ -419,11 +485,13 @@
    "tanya": "Periksa kaki.",
    "a": {
     "teks": "Femur kaki belakang membesar untuk melompat, atau kaki depan untuk menggali.",
-    "takson": "orthoptera"
+    "takson": "orthoptera",
+    "gambar": "34a.svg"
    },
    "b": {
     "teks": "Kaki tidak demikian.",
-    "ke": "35"
+    "ke": "35",
+    "gambar": "34b.svg"
    }
   },
   {
@@ -431,11 +499,13 @@
    "tanya": "Periksa kaki depan.",
    "a": {
     "teks": "Kaki depan <b>raptorial</b> berduri untuk menangkap mangsa.",
-    "takson": "mantodea"
+    "takson": "mantodea",
+    "gambar": "35a.svg"
    },
    "b": {
     "teks": "Kaki depan biasa.",
-    "ke": "36"
+    "ke": "36",
+    "gambar": "35b.svg"
    }
   },
   {
@@ -443,11 +513,13 @@
    "tanya": "Perhatikan bentuk tubuh.",
    "a": {
     "teks": "Tubuh seperti ranting atau daun; gerak lambat.",
-    "takson": "phasmida"
+    "takson": "phasmida",
+    "gambar": "36a.svg"
    },
    "b": {
     "teks": "Tidak seperti ranting/daun.",
-    "ke": "37"
+    "ke": "37",
+    "gambar": "36b.svg"
    }
   },
   {
@@ -455,11 +527,13 @@
    "tanya": "Perhatikan antena, warna dan cara hidup.",
    "a": {
     "teks": "Tubuh lunak pucat; antena seperti untaian manik-manik; hidup berkoloni dalam kayu/tanah (rayap pekerja atau prajurit).",
-    "takson": "isoptera"
+    "takson": "isoptera",
+    "gambar": "37a.svg"
    },
    "b": {
     "teks": "Tidak seperti di atas.",
-    "ke": "38"
+    "ke": "38",
+    "gambar": "37b.svg"
    }
   },
   {
@@ -467,11 +541,13 @@
    "tanya": "Perhatikan pronotum dan ukuran.",
    "a": {
     "teks": "Tubuh pipih oval; pronotum lebar menutupi kepala; antena panjang seperti benang.",
-    "takson": "blattodea"
+    "takson": "blattodea",
+    "gambar": "38a.svg"
    },
    "b": {
     "teks": "Kecil (< 6 mm), lunak; klipeus menggembung; sering di buku, kertas, atau kulit kayu.",
-    "takson": "psocodea"
+    "takson": "psocodea",
+    "gambar": "38b.svg"
    }
   }
  ]

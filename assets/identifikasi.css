@@ -34,3 +34,7 @@ footer{text-align:center;font-size:.85em;color:var(--m);padding:20px}
 .tag.k:hover{background:var(--b)}
 .kartu.kamus{border-left:4px solid var(--a)}
 .kamus-hasil{margin:10px 0;padding:8px 10px;background:var(--l);border-radius:8px}
+.opsi.bergambar{display:flex;gap:14px;align-items:center}
+.opsi-gambar{flex:0 0 auto;width:240px;max-width:42%;height:auto;background:#fff;border:1px solid var(--b);border-radius:8px}
+.opsi-teks{flex:1 1 auto}
+@media (max-width:560px){.opsi.bergambar{display:block}.opsi-gambar{display:block;width:100%;max-width:320px;margin:0 auto 8px}}

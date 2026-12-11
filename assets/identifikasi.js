@@ -1,9 +1,10 @@
 /* Identifikasi Serangga - mesin kunci dikotom. (c) Choirul Mahdianto, informasiserangga.com */
 (function(){
-var root=document.getElementById('app');if(!root)return;
-var BASE=root.getAttribute('data-base')||'./';
+var root=document.getElementById('app')||document.getElementById('identifikasi-serangga');if(!root)return;
+var BASE=root.getAttribute('data-base')||root.getAttribute('data-sumber')||'./';
 var D={kunci:{},takson:null,pustaka:null,indeks:null},K=null,hist=[];
 function esc(s){return String(s==null?'':s).replace(/&/g,'&amp;').replace(/</g,'&lt;').replace(/>/g,'&gt;')}
+function lapor(nama,data){try{if(typeof window.gtag==='function')window.gtag('event',nama,data)}catch(e){}}
 function j(p){return fetch(BASE+p).then(function(r){if(!r.ok)throw new Error(p);return r.json()})}
 function el(id){return document.getElementById(id)}
 function cp(no){for(var i=0;i<K.couplet.length;i++)if(K.couplet[i].no===no)return K.couplet[i]}
@@ -34,12 +35,13 @@ function tampil(){
   el('judul-kunci').textContent=K.judul;
   el('cakupan').textContent=K.cakupan;
   var v=el('tampilan');v.innerHTML='';
-  if(p.takson){el('langkah').textContent='Hasil identifikasi';v.appendChild(kartuTakson(p.takson,true))}
+  if(p.takson){el('langkah').textContent='Hasil identifikasi';v.appendChild(kartuTakson(p.takson,true));lapor('identifikasi_hasil',{kunci:K.id,takson:p.takson,langkah:hist.length})}
   else{var c=cp(p.no);el('langkah').textContent='Langkah '+(hist.length+1)+' | Couplet '+c.no;
     var q=document.createElement('div');q.className='tanya';q.textContent=c.tanya;v.appendChild(q);
-    ['a','b'].forEach(function(s){var b=document.createElement('button');b.type='button';b.className='opsi';
-      b.innerHTML='<b>'+esc(c.no)+s+'.</b> '+c[s].teks;
-      b.onclick=function(){hist.push({no:c.no,p:s});tampil();window.scrollTo({top:root.offsetTop-10,behavior:'smooth'})};v.appendChild(b)});
+    ['a','b'].forEach(function(s){var b=document.createElement('button');b.type='button';b.className='opsi'+(c[s].gambar?' bergambar':'');
+      var tx=document.createElement('div');tx.innerHTML=c[s].teks;
+      b.innerHTML=(c[s].gambar?'<img class="opsi-gambar" loading="lazy" width="240" height="160" src="'+BASE+'assets/gambar/'+esc(K.id)+'/'+esc(c[s].gambar)+'" alt="Ilustrasi pilihan '+esc(c.no)+s+': '+esc(tx.textContent)+'">':'')+'<span class="opsi-teks"><b>'+esc(c.no)+s+'.</b> '+c[s].teks+'</span>';
+      b.onclick=function(){hist.push({no:c.no,p:s});tampil();window.scrollTo({top:root.getBoundingClientRect().top+window.pageYOffset-10,behavior:'smooth'})};v.appendChild(b)});
   }
   var ol=el('jalur');ol.innerHTML='';
   hist.forEach(function(h){var li=document.createElement('li');var t=document.createElement('div');t.innerHTML=cp(h.no)[h.p].teks;li.textContent='['+h.no+h.p+'] '+t.textContent;ol.appendChild(li)});
